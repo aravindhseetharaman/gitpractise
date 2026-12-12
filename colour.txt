@@ -1,1 +1,1 @@
-favourite colour: red
+favourite color:blue
